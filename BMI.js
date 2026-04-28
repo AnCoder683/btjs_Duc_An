@@ -11,6 +11,9 @@
   }
 };
 
-const weight = window.prompt("Nhập cân nặng của bạn (kg):");
-const height = window.prompt("Nhập chiều cao của bạn (m):");
-calcBMI(weight, height);
+const bai1 = function () {
+  const weight = window.prompt("Nhập cân nặng của bạn (kg):");
+  const height = window.prompt("Nhập chiều cao của bạn (m):");
+  calcBMI(weight, height);
+};
+

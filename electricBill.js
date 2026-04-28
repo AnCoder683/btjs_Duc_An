@@ -19,8 +19,10 @@
   console.log(`Số tiền cần trả: ${bill}đ`);
 };
 
-// Output:
-electricBill(30); // Output: Số tiền cần trả: 45000đ
-electricBill(75); // Output: Số tiền cần trả: 125000đ
-electricBill(-10); // Output: Số điện không hợp lệ
-electricBill("abc"); // Output: Số điện không hợp lệ
+const bai10 = function () {
+  // Output:
+  electricBill(30); // Output: Số tiền cần trả: 45000đ
+  electricBill(75); // Output: Số tiền cần trả: 125000đ
+  electricBill(-10); // Output: Số điện không hợp lệ
+  electricBill("abc"); // Output: Số điện không hợp lệ
+};

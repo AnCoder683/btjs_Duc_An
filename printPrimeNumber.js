@@ -15,5 +15,7 @@
   console.log(txt);
 };
 
-const n = parseInt(window.prompt("Nhập n: "));
-printPrimeNumber(n);
+const bai6 = function () {
+  const n = parseInt(window.prompt("Nhập n: "));
+  printPrimeNumber(n);
+};

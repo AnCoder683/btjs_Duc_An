@@ -8,5 +8,7 @@
   console.log(txt);
 };
 
-const n = parseInt(window.prompt("Nhập n: "));
-printSquareNumber(n);
+const bai5 = function () {
+  const n = parseInt(window.prompt("Nhập n: "));
+  printSquareNumber(n);
+};

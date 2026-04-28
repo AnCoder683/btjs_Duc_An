@@ -27,11 +27,13 @@ function taxSalary(salary) {
   console.log(tax.toLocaleString("vi-VN"));
 }
 
-// Output:
-taxSalary(10_000_000); // 0
-taxSalary(15_000_000); // 200.000
-taxSalary(30_000_000); // 1.200.000
-taxSalary(60_000_000); // 1.200.000
-taxSalary(100_000_000); // 15.200.000
-taxSalary(-10_000_000); // Thu nhập không hợp lệ
-taxSalary("abc"); // Thu nhập không hợp lệ
+const bai11 = function () {
+  // Output:
+  taxSalary(10_000_000); // 0
+  taxSalary(15_000_000); // 200.000
+  taxSalary(30_000_000); // 1.200.000
+  taxSalary(60_000_000); // 1.200.000
+  taxSalary(100_000_000); // 15.200.000
+  taxSalary(-10_000_000); // Thu nhập không hợp lệ
+  taxSalary("abc"); // Thu nhập không hợp lệ
+};

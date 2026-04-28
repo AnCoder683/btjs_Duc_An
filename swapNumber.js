@@ -4,6 +4,8 @@
   a = b - a;
   console.log("a: " + a);
   console.log("b: " + b);
-}
+};
 
-swapNumber(3, 5)
+const bai2 = function () {
+  swapNumber(3, 5);
+};

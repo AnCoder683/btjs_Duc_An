@@ -5,4 +5,6 @@
   console.log(max);
 };
 
-findMaxNumber(3, 5, 2);
+const bai7 = function () {
+  findMaxNumber(3, 5, 2);
+};

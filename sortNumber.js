@@ -3,7 +3,6 @@
     a = a - b;
     b = a + b;
     a = b - a;
-
   }
 
   if (b > c) {
@@ -21,4 +20,6 @@
   console.log(a, b, c);
 }
 
-sortNumber(3, 2, 1);
+const bai3 = function () {
+  sortNumber(3, 2, 1);
+};

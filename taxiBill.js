@@ -11,8 +11,10 @@
   console.log(`Số tiền cần trả: ${bill}đ`);
 };
 
-taxiBill(0.1); // Output: Số tiền cần trả: 10000đ
-taxiBill(1); // Output: Số tiền cần trả: 10000đ
-taxiBill(10); // Output: Số tiền cần trả: 82000đ
-taxiBill(-5); // Output: Số km không hợp lệ
-taxiBill("abc"); // Output: Số km không hợp lệ
+const bai9 = function () {
+  taxiBill(0.1); // Output: Số tiền cần trả: 10000đ
+  taxiBill(1); // Output: Số tiền cần trả: 10000đ
+  taxiBill(10); // Output: Số tiền cần trả: 82000đ
+  taxiBill(-5); // Output: Số km không hợp lệ
+  taxiBill("abc"); // Output: Số km không hợp lệ
+};
